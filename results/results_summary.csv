@@ -1,0 +1,64 @@
+Experiment,Metric,Value
+Detection Simulation,Total Detections Generated,2352
+Detection Simulation,Avg Detections per Frame,7.84
+Detection Simulation,Avg Confidence,0.7674
+Tracking Simulation,Total Confirmed Tracks,8
+Tracking Simulation,Total ID Switches,0
+Tracking Simulation,Total Fragmentations,81
+Tracking Simulation,Avg Track Length (Frames),225.8
+Latency Benchmark (edge_only),Mean Latency (ms),3.43
+Latency Benchmark (edge_only),Throughput (FPS),291.3
+Latency Benchmark (edge_only),ID Switches,0
+Latency Benchmark (cloud_only),Mean Latency (ms),60.91
+Latency Benchmark (cloud_only),Throughput (FPS),16.4
+Latency Benchmark (cloud_only),ID Switches,39
+Latency Benchmark (hybrid),Mean Latency (ms),45.75
+Latency Benchmark (hybrid),Throughput (FPS),21.9
+Latency Benchmark (hybrid),ID Switches,43
+Adaptive Orchestration,Avg Latency Dynamic (ms),15.1
+Adaptive Orchestration,Avg Latency Always-Edge (ms),14.77
+Adaptive Orchestration,Avg Latency Always-Cloud (ms),194.88
+Adaptive Orchestration,Latency Savings vs Always-Edge (%),-2.2
+Adaptive Orchestration,Latency Savings vs Always-Cloud (%),92.3
+Adaptive Orchestration,Edge Routing Ratio,0.276
+Adaptive Orchestration,Hybrid Routing Ratio,0.724
+Adaptive Orchestration,Cloud Routing Ratio,0.0
+Thermal vs RGB (rgb_default),Precision,1.0
+Thermal vs RGB (rgb_default),Recall,1.0
+Thermal vs RGB (rgb_default),IDF1 Score,1.0
+Thermal vs RGB (rgb_default),ID Switches,0
+Thermal vs RGB (thermal_default),Precision,1.0
+Thermal vs RGB (thermal_default),Recall,0.761
+Thermal vs RGB (thermal_default),IDF1 Score,0.864
+Thermal vs RGB (thermal_default),ID Switches,127
+Thermal vs RGB (thermal_tuned),Precision,1.0
+Thermal vs RGB (thermal_tuned),Recall,0.982
+Thermal vs RGB (thermal_tuned),IDF1 Score,0.991
+Thermal vs RGB (thermal_tuned),ID Switches,239
+NMS Comparison (nms_0.3),TP Recall Rate,0.99
+NMS Comparison (nms_0.3),FP Redundancy Ratio,0.068
+NMS Comparison (nms_0.3),Downstream ID Switches,95
+NMS Comparison (nms_0.45),TP Recall Rate,0.998
+NMS Comparison (nms_0.45),FP Redundancy Ratio,0.35
+NMS Comparison (nms_0.45),Downstream ID Switches,634
+NMS Comparison (nms_0.6),TP Recall Rate,1.0
+NMS Comparison (nms_0.6),FP Redundancy Ratio,0.653
+NMS Comparison (nms_0.6),Downstream ID Switches,1682
+NMS Comparison (soft_nms),TP Recall Rate,0.999
+NMS Comparison (soft_nms),FP Redundancy Ratio,0.588
+NMS Comparison (soft_nms),Downstream ID Switches,1424
+NMS Comparison (learned_supp_proxy),TP Recall Rate,0.997
+NMS Comparison (learned_supp_proxy),FP Redundancy Ratio,0.364
+NMS Comparison (learned_supp_proxy),Downstream ID Switches,648
+Cross-Domain (sparse),MOTA,0.96
+Cross-Domain (sparse),MOTP,1.0
+Cross-Domain (sparse),IDF1 Score,0.98
+Cross-Domain (sparse),Throughput (FPS),250.0
+Cross-Domain (moderate),MOTA,0.85
+Cross-Domain (moderate),MOTP,1.0
+Cross-Domain (moderate),IDF1 Score,0.934
+Cross-Domain (moderate),Throughput (FPS),111.1
+Cross-Domain (dense),MOTA,0.677
+Cross-Domain (dense),MOTP,1.0
+Cross-Domain (dense),IDF1 Score,0.89
+Cross-Domain (dense),Throughput (FPS),45.5

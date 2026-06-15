@@ -1,0 +1,4 @@
+modality_config,threshold,total_detections,id_switches,fragmentations,precision,recall,idf1
+rgb_default,0.5,2431.0,0.0,2666.0,1.0,1.0,1.0
+thermal_default,0.5,1849.0,127.0,9156.0,1.0,0.761,0.864
+thermal_tuned,0.3,2387.0,239.0,10112.0,1.0,0.982,0.991
